@@ -1,22 +1,18 @@
-# Welcome to the CIS 3345 Project Wiki
+# 📂 Digital Forensics Case: CIS-3345-LO-NS-SL
 
-## 📂 Project Overview
-**Repository:** [CIS-3345-LO-NS-SL](https://github.com/lfoliveira08/CIS-3345-LO-NS-SL)  
-**Course:** CIS 3345  
-**Semester:** Fall 2025
+## 📋 Case Overview
+**Case Number:** CIS-3345-2025-FALL  
+**Subject:** John Smith  
+**Allegation:** Harassment and creation/distribution of inappropriate content.  
+**Investigative Team:**
+* **Lead Investigator:** Lucas Oliveira (LO)
+* **Forensic Analyst:** Nicholas Surname (NS)
+* **Evidence Custodian:** Seth Lastname (SL)
 
-### 📝 Abstract
-This project is designed to [Insert a 1-sentence summary of what your program does, e.g., "manage network traffic logs" or "calculate structural loads"]. It serves as the final deliverable for the CIS 3345 curriculum, demonstrating our ability to implement [mention key concept, e.g., secure coding/object-oriented design].
+## 🎯 Investigation Objectives
+1.  **Recover Chat Logs:** Analyze Discord and Steam for threats against Jane Doe.
+2.  **Video Analysis:** Locate the "meme" video and determine its origin/creation date.
+3.  **Timeline Reconstruction:** Build a timeline of user activity correlating to the harassment.
 
-### 🚀 Key Features
-* **Feature 1:** [e.g., User Authentication] - Secure login and registration.
-* **Feature 2:** [e.g., Data Analysis] - Processes input files to generate reports.
-* **Feature 3:** [e.g., Automation] - Scripts to automate daily tasks.
-
-### 👥 The Team
-* **LO:** [Lucas Oliveira?] - *[Role, e.g., Lead Developer]*
-* **NS:** [Name Surname] - *[Role, e.g., Backend Engineer]*
-* **SL:** [Surname Lastname] - *[Role, e.g., QA & Documentation]*
-
----
-*For installation instructions, please navigate to the **Installation and Usage** page.*
+## ⚠️ Chain of Custody Warning
+*This is a simulated investigation. All "evidence" listed in this Wiki is for educational purposes for course CIS 3345.*
