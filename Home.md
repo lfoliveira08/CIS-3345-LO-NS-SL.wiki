@@ -6,8 +6,8 @@
 **Allegation:** Harassment and creation/distribution of inappropriate content.  
 **Investigative Team:**
 * **Lead Investigator:** Lucas Oliveira (LO)
-* **Forensic Analyst:** Nicholas Surname (NS)
-* **Evidence Custodian:** Seth Lastname (SL)
+* **Forensic Analyst:** Nicholas (NS)
+* **Evidence Custodian:** Seth (SL)
 
 ## 🎯 Investigation Objectives
 1.  **Recover Chat Logs:** Analyze Discord and Steam for threats against Jane Doe.
