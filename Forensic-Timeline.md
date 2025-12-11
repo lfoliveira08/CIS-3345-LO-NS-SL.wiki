@@ -14,6 +14,3 @@
 
 ## 📝 Narrative Summary
 [cite_start]*Replace this text with your paragraph summary connecting the dots above, explaining how John Smith created the video and then distributed it.* [cite: 138]
-
----
-**Status:** 🟡 In Progress / 🟢 Complete
