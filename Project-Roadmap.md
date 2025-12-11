@@ -1,7 +1,7 @@
 # 🕵️ Digital Forensics Investigation Backlog
 
 **Project:** CIS-3345-LO-NS-SL  
-**Status:** Completed 
+**Status:** Completed     
 **Team:** Luis (LO), Nicholas (NS), Seth (SL)
 
 ---
