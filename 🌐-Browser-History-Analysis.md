@@ -18,6 +18,3 @@
 | 2025-10-12 14:30 | Chrome | `discord.com/channels/...` | Discord |
 | 2025-10-12 14:45 | Chrome | `drive.google.com/upload` | Google Drive - Upload |
 | 2025-10-12 15:00 | Chrome | `youtube.com/watch?v=...` | [Video Title] |
-
----
-**Status:** 🟡 In Progress / 🟢 Complete
